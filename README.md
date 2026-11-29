@@ -1,4 +1,5 @@
-# model_arena
+# model_arena (work in progress)
+<img width="2840" height="1530" alt="image" src="https://github.com/user-attachments/assets/cac89bbf-5d8c-4334-af77-fa05573e29a1" />
 
 Chat with LLMs and compare them on small evals, via [OpenRouter](https://openrouter.ai).
 
