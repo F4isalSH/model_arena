@@ -1,0 +1,20 @@
+{"id":"x01","input":{"text":"Hi, this is Sarah Chen. I sent you $1,250.00 on 2025-02-14 for the design work."},"target":{"payer":"Sarah Chen","date":"2025-02-14","amount":1250,"currency":"USD"}}
+{"id":"x02","input":{"text":"تم استلام مبلغ 5,000 ريال سعودي من أحمد العتيبي بتاريخ 2025-02-20."},"target":{"payer":"أحمد العتيبي","date":"2025-02-20","amount":5000,"currency":"SAR"}}
+{"id":"x03","input":{"text":"Invoice addressed to Omar Haddad: €980, due 5 March 2025."},"target":{"payer":"Omar Haddad","date":"2025-03-05","amount":980,"currency":"EUR"}}
+{"id":"x04","input":{"text":"دفع خالد المنصوري مبلغ ٢٬٧٥٠ دينار كويتي يوم ٢٠٢٥/٠١/٣١."},"target":{"payer":"خالد المنصوري","date":"2025-01-31","amount":2750,"currency":"KWD"}}
+{"id":"x05","input":{"text":"Got $60 from Tom Becker for the concert tickets."},"target":{"payer":"Tom Becker","date":null,"amount":60,"currency":"USD"}}
+{"id":"x06","input":{"text":"Payment received: 3,400 GBP from James O'Neill, dated 28 January 2025."},"target":{"payer":"James O'Neill","date":"2025-01-28","amount":3400,"currency":"GBP"}}
+{"id":"x07","input":{"text":"فاتورة باسم ريم الشمري بقيمة 1200 درهم إماراتي، تاريخ الاستحقاق 15 مارس 2025."},"target":{"payer":"ريم الشمري","date":"2025-03-15","amount":1200,"currency":"AED"}}
+{"id":"x08","input":{"text":"Priya Nair paid 15,000 Japanese yen on Feb 3rd, 2025."},"target":{"payer":"Priya Nair","date":"2025-02-03","amount":15000,"currency":"JPY"}}
+{"id":"x09","input":{"text":"Kenji Watanabe was charged $500 on 2025-02-10, then refunded $120 the same day."},"target":{"payer":"Kenji Watanabe","date":"2025-02-10","amount":380,"currency":"USD"}}
+{"id":"x10","input":{"text":"حوّلت نورة القحطاني ٨٠٠ ريال قطري في ٣ فبراير ٢٠٢٥."},"target":{"payer":"نورة القحطاني","date":"2025-02-03","amount":800,"currency":"QAR"}}
+{"id":"x11","input":{"text":"Transfer of 750.50 CAD from Liam Tremblay on 2025-01-09."},"target":{"payer":"Liam Tremblay","date":"2025-01-09","amount":750.5,"currency":"CAD"}}
+{"id":"x12","input":{"text":"Payment of €45.99 processed on 2025-03-02."},"target":{"payer":null,"date":"2025-03-02","amount":45.99,"currency":"EUR"}}
+{"id":"x13","input":{"text":"استلمنا من يوسف الحربي ألفين وخمسمائة ريال سعودي بتاريخ 1 مارس 2025."},"target":{"payer":"يوسف الحربي","date":"2025-03-01","amount":2500,"currency":"SAR"}}
+{"id":"x14","input":{"text":"Wire from Tariq Al-Rashid: 10,000 USD, sent 2025-02-27."},"target":{"payer":"Tariq Al-Rashid","date":"2025-02-27","amount":10000,"currency":"USD"}}
+{"id":"x15","input":{"text":"Anna Kowalski will pay 300 EUR this coming Friday."},"target":{"payer":"Anna Kowalski","date":"2025-03-14","amount":300,"currency":"EUR"}}
+{"id":"x16","input":{"text":"دفع سعد الدوسري ١٢٫٥ ألف ريال سعودي يوم ٢٠٢٥/٠٢/١١."},"target":{"payer":"سعد الدوسري","date":"2025-02-11","amount":12500,"currency":"SAR"}}
+{"id":"x17","input":{"text":"Received 90 USD from Diego Ramírez yesterday."},"target":{"payer":"Diego Ramírez","date":"2025-03-09","amount":90,"currency":"USD"}}
+{"id":"x18","input":{"text":"UK office: £2,000 from Emily Walsh, dated 03/04/2025 (UK date format)."},"target":{"payer":"Emily Walsh","date":"2025-04-03","amount":2000,"currency":"GBP"}}
+{"id":"x19","input":{"text":"Hassan Youssef signed a contract worth half a million UAE dirhams on 12 Jan 2025 and paid it in full the same day."},"target":{"payer":"Hassan Youssef","date":"2025-01-12","amount":500000,"currency":"AED"}}
+{"id":"x20","input":{"text":"Lena Fischer forwarded the receipt, but the payment of 1,100 CHF on 2025-02-18 came from her colleague Marco Rossi."},"target":{"payer":"Marco Rossi","date":"2025-02-18","amount":1100,"currency":"CHF"}}

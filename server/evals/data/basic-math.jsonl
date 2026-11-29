@@ -1,0 +1,20 @@
+{"id":"m01","input":{"question":"A shop sells pencils in packs of 8. Maya buys 7 packs and gives away 13 pencils. How many pencils does she have left?"},"target":43}
+{"id":"m02","input":{"question":"A train leaves at 9:40 and arrives at 13:15 the same day. How many minutes does the trip take?"},"target":215}
+{"id":"m03","input":{"question":"A garden is 12 m long and 7 m wide. Fencing costs $9 per metre. How many dollars does it cost to fence the whole perimeter?"},"target":342}
+{"id":"m04","input":{"question":"Liam has $250. He spends 40% of it on a jacket and then $35 on shoes. How many dollars does he have left?"},"target":115}
+{"id":"m05","input":{"question":"A recipe uses 3 eggs for every 12 cookies. How many eggs are needed for 60 cookies?"},"target":15}
+{"id":"m06","input":{"question":"A water tank holds 1,200 litres and is 35% full. How many more litres are needed to fill it?"},"target":780}
+{"id":"m07","input":{"question":"Three friends split a $96 bill equally, and each also adds a $4 tip. How many dollars does each friend pay in total?"},"target":36}
+{"id":"m08","input":{"question":"An empty bus has 48 seats. At the first stop 19 people get on. At the second stop 7 people get off and 23 get on. Everyone sits. How many seats are empty now?"},"target":13}
+{"id":"m09","input":{"question":"A cyclist rides at 18 km/h for 2.5 hours, then at 12 km/h for 1.5 hours. How many kilometres does she ride in total?"},"target":63}
+{"id":"m10","input":{"question":"A book has 320 pages. Noor reads 24 pages a day. After 9 days, how many pages are left?"},"target":104}
+{"id":"m11","input":{"question":"A farmer has 17 cows and 3 times as many sheep. He sells 12 sheep. How many animals does he have now?"},"target":56}
+{"id":"m12","input":{"question":"A phone costs $480 and is discounted by 15%. What is the sale price in dollars?"},"target":408}
+{"id":"m13","input":{"question":"A class has 28 students, and 3/7 of them are in the chess club. How many students are not in the chess club?"},"target":16}
+{"id":"m14","input":{"question":"A rectangle has an area of 84 square cm and a width of 7 cm. What is its perimeter in cm?"},"target":38}
+{"id":"m15","input":{"question":"Omar saves $15 every week, starting from nothing. After how many weeks will he first have at least $200?"},"target":14}
+{"id":"m16","input":{"question":"A movie starts at 7:45 pm and lasts 2 hours 50 minutes. How many minutes after 10:00 pm does it end?"},"target":35}
+{"id":"m17","input":{"question":"Each box holds 24 apples. A store has 1,000 apples. How many boxes can it fill completely?"},"target":41}
+{"id":"m18","input":{"question":"A car uses 6 litres of fuel per 100 km, and fuel costs $1.50 per litre. How many dollars does the fuel for a 450 km trip cost?"},"target":40.5}
+{"id":"m19","input":{"question":"The sum of three consecutive integers is 141. What is the largest of them?"},"target":48}
+{"id":"m20","input":{"question":"Sara is 4 years older than her brother. In 6 years, their ages will add up to 40. How old is Sara now?"},"target":16}
