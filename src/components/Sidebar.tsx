@@ -1,6 +1,9 @@
 import type { View } from '../types'
 
-export type SidebarItem = { id: string; title: string; subtitle?: string }
+// `meta` = short text on the right of a one-line row (instead of a subtitle underneath).
+export type SidebarItem = { id: string; title: string; subtitle?: string; meta?: string }
+
+export type SidebarSearch = { query: string; onQuery: (q: string) => void; placeholder: string; hint?: string }
 
 type Props = {
   view: View
@@ -9,16 +12,17 @@ type Props = {
   activeId: string | null
   onSelect: (id: string) => void
   onNew?: () => void
+  search?: SidebarSearch
   open: boolean
 }
 
 const LABELS: Record<View, { list: string; empty: string; new?: string }> = {
   chat: { list: 'Recent', empty: 'No chats yet', new: 'New chat' },
   arena: { list: 'Recent runs', empty: 'No runs yet', new: 'New eval run' },
-  models: { list: 'Models with runs', empty: 'Run an eval to see models here' },
+  models: { list: 'Models', empty: 'No models match' },
 }
 
-export function Sidebar({ view, onViewChange, items, activeId, onSelect, onNew, open }: Props) {
+export function Sidebar({ view, onViewChange, items, activeId, onSelect, onNew, search, open }: Props) {
   const labels = LABELS[view]
   return (
     <aside className={open ? 'sidebar' : 'sidebar collapsed'}>
@@ -57,18 +61,31 @@ export function Sidebar({ view, onViewChange, items, activeId, onSelect, onNew, 
       </div>
       <nav className="conv-list">
         <div className="conv-label">{labels.list}</div>
+        {search && (
+          <input
+            className="sidebar-search"
+            type="search"
+            placeholder={search.placeholder}
+            value={search.query}
+            onChange={(e) => search.onQuery(e.target.value)}
+            onKeyDown={(e) => e.key === 'Escape' && search.onQuery('')}
+            aria-label={search.placeholder}
+          />
+        )}
         {view !== 'chat' && items.length === 0 && <div className="conv-empty">{labels.empty}</div>}
         {items.map((c) => (
           <button
             key={c.id}
-            className={c.id === activeId ? 'conv-item active' : 'conv-item'}
+            className={`conv-item${c.meta ? ' inline' : ''}${c.id === activeId ? ' active' : ''}`}
             onClick={() => onSelect(c.id)}
             title={c.title}
           >
             <span className="conv-title">{c.title}</span>
             {c.subtitle && <span className="conv-sub">{c.subtitle}</span>}
+            {c.meta && <span className="conv-meta">{c.meta}</span>}
           </button>
         ))}
+        {search?.hint && <div className="conv-empty">{search.hint}</div>}
       </nav>
       <div className="sidebar-footer">
         <div className="avatar">U</div>

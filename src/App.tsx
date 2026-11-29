@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Sidebar, type SidebarItem } from './components/Sidebar'
+import { Sidebar, type SidebarItem, type SidebarSearch } from './components/Sidebar'
 import { ModelPicker } from './components/ModelPicker'
 import { MessageList } from './components/MessageList'
 import { Composer } from './components/Composer'
@@ -42,6 +42,7 @@ export default function App() {
 
   // Models state
   const [activeModelId, setActiveModelId] = useState<string | null>(null)
+  const [modelQuery, setModelQuery] = useState('')
 
   // Keep run history in localStorage.
   useEffect(() => saveRuns(runs), [runs])
@@ -181,16 +182,29 @@ export default function App() {
     setView('arena')
   }
 
+  // Models sidebar stays minimal: the leaderboard, the open model, and search results only while typing.
+  const modelItem = (id: string): SidebarItem => {
+    const n = runs.filter((r) => r.modelIds.includes(id)).length
+    return { id, title: shortName(modelList.find((m) => m.id === id), id), meta: `${n} run${n === 1 ? '' : 's'}` }
+  }
+  const q = modelQuery.trim().toLowerCase()
+  const modelMatches = q
+    ? historyModelIds.filter((id) => `${id} ${shortName(modelList.find((m) => m.id === id), id)}`.toLowerCase().includes(q))
+    : []
+  const modelSearch: SidebarSearch = {
+    query: modelQuery,
+    onQuery: setModelQuery,
+    placeholder: `Find a model (${historyModelIds.length})…`,
+    hint: q ? undefined : historyModelIds.length ? 'Type to search, or click a name in the leaderboard.' : 'Run an eval to see models here.',
+  }
+
   const sidebarItems: SidebarItem[] =
     view === 'chat'
       ? conversations.map((c) => ({ id: c.id, title: c.title }))
       : view === 'models'
         ? [
-            { id: LEADERBOARD_ID, title: '◆ Leaderboard', subtitle: 'all models, every eval' },
-            ...historyModelIds.map((id) => {
-              const n = runs.filter((r) => r.modelIds.includes(id)).length
-              return { id, title: shortName(modelList.find((m) => m.id === id), id), subtitle: `${n} run${n === 1 ? '' : 's'}` }
-            }),
+            { id: LEADERBOARD_ID, title: '◆ Leaderboard' },
+            ...(q ? modelMatches : shownModelId ? [shownModelId] : []).map(modelItem),
           ]
         : runs.map((r) => ({
           id: r.id,
@@ -215,6 +229,7 @@ export default function App() {
               : setActiveRunId
         }
         onNew={view === 'chat' ? newChat : view === 'arena' ? newRun : undefined}
+        search={view === 'models' ? modelSearch : undefined}
         open={sidebarOpen}
       />
       <main className="main">
