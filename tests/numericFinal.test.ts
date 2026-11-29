@@ -8,8 +8,20 @@ describe('numericFinal scorer (Basic Math)', () => {
     assert.equal(extractFinalNumber('Answer: 10\n…wait, recheck.\nAnswer: 12'), '12')
   })
 
-  it('falls back to the last number when there is no "Answer:" line', () => {
-    assert.equal(extractFinalNumber('First 5, then 9, so the result is 215'), '215')
+  it('does not guess from stray numbers when there is no "Answer:" line', () => {
+    assert.equal(extractFinalNumber('First 5, then 9, so the result is 215'), undefined)
+    assert.deepEqual(numericFinal('The trip takes 215 minutes.', 215), { passed: false, extracted: 'no "Answer:" line' })
+  })
+
+  it('only reads "Answer:" at the start of a line', () => {
+    assert.equal(extractFinalNumber('The answer: maybe 12 or 15.\nAnswer: 15'), '15')
+    assert.equal(extractFinalNumber('My answer: 12 is wrong'), undefined)
+  })
+
+  it('tolerates markdown bold and "Final answer:"', () => {
+    assert.equal(extractFinalNumber('**Answer:** 43'), '43')
+    assert.equal(extractFinalNumber('**Answer: 43**'), '43')
+    assert.equal(extractFinalNumber('Final answer: 43'), '43')
   })
 
   it('accepts money and thousands separators', () => {
@@ -26,6 +38,6 @@ describe('numericFinal scorer (Basic Math)', () => {
   })
 
   it('fails a reply with no number at all', () => {
-    assert.deepEqual(numericFinal('I cannot solve this.', 43), { passed: false })
+    assert.deepEqual(numericFinal('I cannot solve this.', 43), { passed: false, extracted: 'no "Answer:" line' })
   })
 })

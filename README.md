@@ -7,9 +7,13 @@ Chat with LLMs and compare them on small evals, via [OpenRouter](https://openrou
 Requires Node 22+.
 
 ```bash
-npm install
+pnpm install
 cp .env.example .env   # then add your OPENROUTER_API_KEY
-npm run dev
+pnpm dev
 ```
 
 Open http://localhost:5173.
+
+## License
+
+© 2026 Faisal Alshawan. All rights reserved.

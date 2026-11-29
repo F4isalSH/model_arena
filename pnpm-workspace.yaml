@@ -1,0 +1,18 @@
+# Supply-chain hardening.
+
+# No dependency may run install scripts. esbuild's is only a fallback: its prebuilt binary comes as a regular package.
+allowBuilds:
+  esbuild: false
+
+# Only install versions published at least 7 days ago (in minutes), so a hijacked release has time to be caught.
+minimumReleaseAge: 10080
+
+# Refuse a version whose publish trust is weaker than earlier ones (e.g. no longer published from trusted CI).
+trustPolicy: no-downgrade
+
+# Sub-dependencies must come from the registry, not git URLs or tarballs.
+blockExoticSubdeps: true
+
+# Reviewed exceptions. undici-types is type definitions only (via @types/node), published Nov 2024 by its usual maintainer.
+trustPolicyExclude:
+  - undici-types@6.21.0

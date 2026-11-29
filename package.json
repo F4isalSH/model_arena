@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "concurrently -k -n web,bff -c blue,green \"npm:dev:web\" \"npm:dev:bff\"",
+    "dev": "concurrently -k -n web,bff -c blue,green \"pnpm:dev:web\" \"pnpm:dev:bff\"",
     "dev:web": "vite",
     "dev:bff": "tsx watch server/index.ts",
     "build": "tsc -b && vite build",
@@ -29,6 +29,9 @@
     "tsx": "^4.23.15",
     "typescript": "~7.0.2",
     "vite": "^8.3.6"
+  },
+  "devEngines": {
+    "packageManager": { "name": "pnpm", "version": "11.29.0", "onFail": "error" }
   },
   "engines": {
     "node": ">=22"
