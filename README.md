@@ -1,5 +1,6 @@
-# model_arena (work in progress)
-<img width="2840" height="1530" alt="image" src="https://github.com/user-attachments/assets/cac89bbf-5d8c-4334-af77-fa05573e29a1" />
+# model_arena (learning project)
+
+<img width="2838" height="1422" alt="image" src="https://github.com/user-attachments/assets/0653e6f6-5d16-404a-972a-f5a7f0d5afdf" />
 
 Chat with LLMs and compare them on small evals, via [OpenRouter](https://openrouter.ai).
 
