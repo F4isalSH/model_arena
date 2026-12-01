@@ -1,4 +1,4 @@
-# model_arena (learning project)
+# model_arena
 
 <img width="2838" height="1422" alt="image" src="https://github.com/user-attachments/assets/0653e6f6-5d16-404a-972a-f5a7f0d5afdf" />
 
@@ -15,6 +15,8 @@ pnpm dev
 ```
 
 Open http://localhost:5173.
+
+This project will have continuous updates. 
 
 ## License
 
